@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Venkat Majhi, B.Tech student and web development enthusiast.">
+
+    <title>Venkat Majhi — Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="#home" class="logo">VM<span>.</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <button
+                class="theme-toggle"
+                id="themeToggle"
+                type="button"
+                aria-label="Switch to dark mode"
+            >
+                <span id="themeIcon">☾</span>
+            </button>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero section-padding" id="home">
+
+            <div class="hero-content reveal">
+
+                <p class="eyebrow">
+                    PORTFOLIO / 2026
+                    <span class="eyebrow-line"></span>
+                    INDIA
+                </p>
+
+                <h1>
+                    Venkat
+                    <br>
+                    <span>Majhi<span class="accent-dot">.</span></span>
+                </h1>
+
+                <div class="hero-bottom">
+
+                    <p class="hero-description">
+                        B.Tech second-year student exploring web development,
+                        programming, and the possibilities of technology.
+                    </p>
+
+                    <a href="#about" class="text-link">
+                        EXPLORE MY WORLD
+                        <span>↓</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-image-wrapper reveal">
+
+                <img
+                    src="photo.jpg"
+                    alt="Portrait of Venkat Majhi"
+                    class="hero-image"
+                >
+
+                <div class="image-caption">
+                    <span>VENKAT MAJHI</span>
+                    <span>STUDENT & DEVELOPER</span>
+                </div>
+
+            </div>
+
+
+            <div class="hero-index">
+                <span>01</span>
+                <span class="index-line"></span>
+                <span>WELCOME</span>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about section-padding" id="about">
+
+            <div class="section-heading reveal">
+
+                <span class="section-number">01 / ABOUT</span>
+
+                <h2>
+                    A little about
+                    <span>me.</span>
+                </h2>
+
+            </div>
+
+
+            <div class="about-content reveal">
+
+                <div class="about-label">
+                    <span>THE PERSON</span>
+                    <span>BEHIND THE CODE</span>
+                </div>
+
+
+                <div class="about-text">
+
+                    <p class="about-intro">
+                        I'm Venkat Majhi, a B.Tech second-year student
+                        interested in technology, programming, and
+                        creating for the web.
+                    </p>
+
+                    <p>
+                        I enjoy learning how websites and applications
+                        work, experimenting with different technologies,
+                        and improving my development skills through
+                        hands-on practice.
+                    </p>
+
+                    <p>
+                        Currently, I'm developing my knowledge of
+                        frontend development and Python-based web
+                        development using tools such as Flask and Bootstrap.
+                    </p>
+
+                    <a href="#contact" class="text-link about-link">
+                        LET'S CONNECT
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+        <section class="skills section-padding" id="skills">
+
+            <div class="section-heading reveal">
+
+                <span class="section-number">02 / SKILLS</span>
+
+                <h2>
+                    Tools of
+                    <span>my trade.</span>
+                </h2>
+
+            </div>
+
+
+            <div class="skills-layout reveal">
+
+                <div class="skills-intro">
+
+                    <p>
+                        Technologies I'm learning and working with
+                        as I develop my programming and web
+                        development experience.
+                    </p>
+
+                </div>
+
+
+                <div class="skills-groups">
+
+                    <div class="skill-group">
+
+                        <span class="skill-category">
+                            01 — FRONTEND
+                        </span>
+
+                        <div class="skill-list">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Bootstrap</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-group">
+
+                        <span class="skill-category">
+                            02 — PROGRAMMING
+                        </span>
+
+                        <div class="skill-list">
+                            <span>Python</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-group">
+
+                        <span class="skill-category">
+                            03 — BACKEND
+                        </span>
+
+                        <div class="skill-list">
+                            <span>Flask</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects section-padding" id="projects">
+
+            <div class="section-heading reveal">
+
+                <span class="section-number">03 / PROJECTS</span>
+
+                <h2>
+                    Selected
+                    <span>work.</span>
+                </h2>
+
+            </div>
+
+
+            <div class="projects-intro reveal">
+
+                <p>
+                    A space for the things I build, experiment with,
+                    and learn along the way.
+                </p>
+
+                <span class="coming-soon">PROJECT ARCHIVE</span>
+
+            </div>
+
+
+            <div class="project-list">
+
+                <!-- PROJECT 01 -->
+                <article class="project-row reveal">
+
+                    <span class="project-number">01</span>
+
+                    <div class="project-info">
+
+                        <h3>Project coming soon.</h3>
+
+                        <p>
+                            This space is reserved for my first featured
+                            project. Details and source code will be
+                            added when available.
+                        </p>
+
+                    </div>
+
+                    <span class="project-status">
+                        UPCOMING
+                    </span>
+
+                </article>
+
+
+                <!-- PROJECT 02 -->
+                <article class="project-row reveal">
+
+                    <span class="project-number">02</span>
+
+                    <div class="project-info">
+
+                        <h3>More to explore.</h3>
+
+                        <p>
+                            A place for future experiments, web applications,
+                            and projects developed as I continue learning.
+                        </p>
+
+                    </div>
+
+                    <span class="project-status">
+                        UPCOMING
+                    </span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section-padding" id="contact">
+
+            <div class="contact-top reveal">
+
+                <span class="section-number">04 / CONTACT</span>
+
+                <span class="contact-note">
+                    HAVE AN IDEA OR WANT TO CONNECT?
+                </span>
+
+            </div>
+
+
+            <div class="contact-main reveal">
+
+                <h2>
+                    Let's start a
+                    <span>conversation.</span>
+                </h2>
+
+                <a
+                    href="mailto:majhivenkat6860@gmail.com"
+                    class="email-link"
+                >
+                    majhivenkat6860@gmail.com
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+
+            <div class="social-links reveal">
+
+                <a
+                    href="http://www.linkedin.com/in/venkat-majhi-888a18457"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    LINKEDIN ↗
+                </a>
+
+                <a
+                    href="https://github.com/venkatmajhi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GITHUB ↗
+                </a>
+
+                <a href="mailto:majhivenkat6860@gmail.com">
+                    EMAIL ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="footer-logo">
+            VM<span>.</span>
+        </a>
+
+        <p>
+            DESIGNED & BUILT BY VENKAT MAJHI
+        </p>
+
+        <a href="#home" class="back-to-top">
+            BACK TO TOP ↑
+        </a>
+
+    </footer>
+
+</body>
+</html>
